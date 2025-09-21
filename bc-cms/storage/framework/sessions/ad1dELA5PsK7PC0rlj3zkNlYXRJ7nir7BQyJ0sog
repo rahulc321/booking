@@ -1,0 +1,146 @@
+a:4:{s:6:"_token";s:40:"dkkCUDqXakDu3YClOJgkCYQWsYR7ThoG7ZTzcb3H";s:7:"message";a:3:{s:6:"status";s:7:"success";s:7:"message";s:44:"Application has been successfully installed.";s:11:"dbOutputLog";s:9579:"
+   INFO  Preparing database.  
+
+  Creating migration table ...................................... 71.57ms DONE
+
+   INFO  Running migrations.  
+
+  2014_02_04_135548_rename_bc_table .............................. 2.40ms DONE
+  2014_10_12_000000_create_users_table ......................... 791.93ms DONE
+  2014_10_12_100000_create_password_resets_table ............... 135.71ms DONE
+  2014_10_12_200000_add_two_factor_columns_to_users_table ...... 415.62ms DONE
+  2019_03_17_114820_create_table_core_pages .................... 172.62ms DONE
+  2019_03_17_140539_create_media_files_table .................... 90.32ms DONE
+  2019_03_20_072502_create_bravo_tours ......................... 251.64ms DONE
+  2019_03_27_081940_create_core_setting_table ................... 73.18ms DONE
+  2019_03_28_101009_create_bravo_booking_table ................. 214.71ms DONE
+  2019_03_28_165911_create_booking_meta_table ................... 71.45ms DONE
+  2019_03_29_093236_update_bookings_table ...................... 403.50ms DONE
+  2019_04_01_150630_create_menu_table ........................... 86.10ms DONE
+  2019_04_02_150630_create_core_news_table ..................... 342.13ms DONE
+  2019_04_03_073553_bravo_tour_category ........................ 158.47ms DONE
+  2019_04_03_080159_bc_location ................................ 440.95ms DONE
+  2019_04_05_143248_create_core_templates_table ................ 100.25ms DONE
+  2019_04_18_152537_create_bravo_tours_meta_table .............. 117.10ms DONE
+  2019_05_07_085430_create_core_languages_table ................. 72.12ms DONE
+  2019_05_07_085442_create_core_translations_table ................... 1s DONE
+  2019_05_17_074008_create_bc_review ........................... 423.22ms DONE
+  2019_05_17_113042_create_attrs_table ......................... 783.07ms DONE
+  2019_05_21_084235_create_bc_contact_table .................... 131.07ms DONE
+  2019_05_28_152845_create_core_subscribers_table .............. 106.36ms DONE
+  2019_06_17_142338_bc_seo ..................................... 320.60ms DONE
+  2019_07_03_070406_update_from_1_0_to_1_1 ....................... 2.20ms DONE
+  2019_07_08_075436_create_core_vendor_plans ................... 107.03ms DONE
+  2019_07_08_083733_create_vendors_plan_payments ............... 121.81ms DONE
+  2019_07_11_083501_update_from_110_to_120 ........................... 1s DONE
+  2019_07_30_072809_create_flight_table .............................. 1s DONE
+  2019_07_30_072809_create_space_table ......................... 667.56ms DONE
+  2019_07_30_072809_create_tour_dates_table .......................... 1s DONE
+  2019_08_05_031018_create_core_vendor_plan_meta_table .......... 73.76ms DONE
+  2019_08_09_163909_create_inbox_table ......................... 376.49ms DONE
+  2019_08_16_094354_update_from_120_to_130 ........................... 1s DONE
+  2019_08_19_000000_create_jobs_table .......................... 397.71ms DONE
+  2019_08_20_162106_create_table_user_upgrade_requests .......... 84.44ms DONE
+  2019_09_13_070650_update_from_130_to_140 ........................... 1s DONE
+  2019_09_20_072809_create_hotel_table ............................... 1s DONE
+  2019_10_22_151319_create_car_table ............................. 0.06ms DONE
+  2019_11_05_092516_update_from_140_to_150 ..................... 785.67ms DONE
+  2019_11_18_085024_update_from_150_to_151 ........................... 2s DONE
+  2019_12_14_000001_create_personal_access_tokens_table ........ 278.75ms DONE
+  2020_03_09_102753_update_from_151_to_160 ..................... 933.10ms DONE
+  2020_04_02_150631_create_core_tags_table ..................... 109.14ms DONE
+  2020_04_05_101016_create_event_table ......................... 526.51ms DONE
+  2020_05_16_073120_update_from_160_to_170 ...................... 85.99ms DONE
+  2020_11_23_092238_create_notifications_table ................. 177.75ms DONE
+  2021_03_19_102157_create_services_table ...................... 309.98ms DONE
+  2021_03_19_102157_update_190 ....................................... 3s DONE
+  2021_04_20_102158_update_from_190_to_200 ..................... 763.64ms DONE
+  2021_08_22_173931_create_role_table .......................... 226.41ms DONE
+  2021_09_16_072809_create_coupon_table ........................ 370.86ms DONE
+  2021_09_28_174324_create_jobs_table ............................ 1.63ms DONE
+  2021_09_29_041836_create_user_plan_table ..................... 506.35ms DONE
+  2021_10_26_151319_create_boat_table .......................... 476.05ms DONE
+  2022_02_08_072809_create_popup_table ......................... 427.06ms DONE
+  2022_02_14_134137_create_bravo_booking_payment_meta .......... 143.04ms DONE
+  2022_02_28_999999_add_active_status_to_users ................. 219.10ms DONE
+  2022_02_28_999999_add_dark_mode_to_users ..................... 230.93ms DONE
+  2022_02_28_999999_add_messenger_color_to_users ............... 265.97ms DONE
+  2022_02_28_999999_create_favorites_table ..................... 101.17ms DONE
+  2022_02_28_999999_create_messages_table ...................... 105.37ms DONE
+  2022_03_01_002101_update_user_table .......................... 458.65ms DONE
+  2022_03_15_040235_update_241_to_242 ............................ 1.61ms DONE
+  2022_03_23_042635_update_242_to_243 ............................ 2.26ms DONE
+  2022_07_11_085656_create_enquiry_reply_table ................. 230.58ms DONE
+  2022_07_13_082318_create_media_folder_table .................. 150.86ms DONE
+  2022_07_25_132120_create_vendor_team .......................... 71.40ms DONE
+  2022_07_31_132706_update_to_250 ................................ 2.45ms DONE
+  2022_10_19_140925_update_to_300 .................................... 2s DONE
+  2023_09_29_041659_create_support_tables ............................ 1s DONE
+  2023_11_09_081405_create_user_wallet_table ................... 175.96ms DONE
+  2023_12_15_151033_create_passenger_table ..................... 241.91ms DONE
+  2023_12_15_164423_update_360 ................................... 3.78ms DONE
+  2023_12_25_160647_create_bravo_pricing_cat_table .............. 89.51ms DONE
+  2023_12_25_161025_create_pricing_cat_relations_table ......... 105.71ms DONE
+  2023_12_25_161443_create_bravo_rates_table ................... 217.48ms DONE
+  2023_12_25_161930_create_bravo_rate_pricings_table ........... 113.61ms DONE
+  2023_12_25_162125_create_bravo_pricing_schedule_table ........ 106.85ms DONE
+  2023_12_25_162506_update_bravo_tour_v2 ............................. 2s DONE
+  2023_12_25_163221_create_bravo_service_time_table ............. 85.33ms DONE
+  2023_12_25_163426_create_tour_availability_table .............. 79.62ms DONE
+  2024_06_25_033046_update_361 ................................... 2.67ms DONE
+  2024_11_27_033046_update_362 ................................. 434.24ms DONE
+  2024_11_28_033046_update_400 ................................... 2.14ms DONE
+  2025_06_06_160012_create_visa_table ................................ 1s DONE
+
+
+   INFO  Seeding database.  
+
+  Themes\BC\Database\Seeders\DatabaseSeeder .......................... RUNNING  
+  Database\Seeders\RolesAndPermissionsSeeder ......................... RUNNING  
+  Database\Seeders\RolesAndPermissionsSeeder ................... 2,610 ms DONE  
+
+  Database\Seeders\Language .......................................... RUNNING  
+  Database\Seeders\Language ....................................... 75 ms DONE  
+
+  Database\Seeders\UsersTableSeeder .................................. RUNNING  
+  Database\Seeders\UsersTableSeeder ............................ 1,727 ms DONE  
+
+  Database\Seeders\MediaFileSeeder ................................... RUNNING  
+  Database\Seeders\MediaFileSeeder ............................. 1,782 ms DONE  
+
+  Database\Seeders\General ........................................... RUNNING  
+  Database\Seeders\General ..................................... 1,791 ms DONE  
+
+  Database\Seeders\LocationSeeder .................................... RUNNING  
+  Database\Seeders\LocationSeeder ................................ 148 ms DONE  
+
+  Database\Seeders\News .............................................. RUNNING  
+  Database\Seeders\News .......................................... 324 ms DONE  
+
+  Database\Seeders\Tour .............................................. RUNNING  
+  Database\Seeders\Tour ........................................ 7,744 ms DONE  
+
+  Database\Seeders\SpaceSeeder ....................................... RUNNING  
+  Database\Seeders\SpaceSeeder ................................. 5,660 ms DONE  
+
+  Database\Seeders\HotelSeeder ....................................... RUNNING  
+  Database\Seeders\HotelSeeder ................................ 10,997 ms DONE  
+
+  Database\Seeders\CarSeeder ......................................... RUNNING  
+  Database\Seeders\CarSeeder ................................... 6,169 ms DONE  
+
+  Database\Seeders\EventSeeder ....................................... RUNNING  
+  Database\Seeders\EventSeeder ................................. 4,767 ms DONE  
+
+  Database\Seeders\FlightSeeder ...................................... RUNNING  
+  Database\Seeders\FlightSeeder ............................... 12,267 ms DONE  
+
+  Database\Seeders\BoatSeeder ........................................ RUNNING  
+  Database\Seeders\BoatSeeder .................................. 6,321 ms DONE  
+
+  Modules\Visa\Database\Seeders\VisaSeeder ........................... RUNNING  
+  Modules\Visa\Database\Seeders\VisaSeeder ....................... 215 ms DONE  
+
+  Themes\BC\Database\Seeders\DatabaseSeeder ................... 62,656 ms DONE  
+
+";}s:6:"_flash";a:2:{s:3:"new";a:0:{}s:3:"old";a:1:{i:0;s:7:"message";}}s:9:"_previous";a:1:{s:3:"url";s:152:"http://127.0.0.1:8000/install/database?admin_email=admin%40adimn.com&admin_password=%242y%2412%24Y5U%2FFEDxlEccaR.dzy4hJuEyfbGQlrUe9PubUKfsQqlSDRfPxnMq6";}}
